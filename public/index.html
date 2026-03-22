@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Cercador de Països</h1>
+
+    <input type="text" id="countryInput" placeholder="Introdueix un país">
+    <button onclick="searchCountry()">Cercar</button>
+
+    <p id="loading" style="display:none;">Carregant dades...</p>
+    <p id="error" style="color:red;"></p>
+
+    <div id="result"></div>
+
+    <h2>Destinacions favorites</h2>
+    <ul id="favorites"></ul>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
